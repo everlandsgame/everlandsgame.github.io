@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026.12.03.2
+
+- Small fixes behind the scenes.
+
 ## 2026.12.03
 
 The first release of Everlands: a tile-laying game in your browser, against 1 to 5 computer players.
