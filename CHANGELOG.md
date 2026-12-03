@@ -1,0 +1,11 @@
+# Changelog
+
+## 2026.12.03
+
+The first release of Everlands: a tile-laying game in your browser, against 1 to 5 computer players.
+
+- **Three levels** for the computer players: easy, normal and hard.
+- **The base game** with The Brook, The Hermit and Farmland, and **sixteen expansions**: Taverns & Spires, Merchants & Masons, Wyrm & Sprite, Watchtowers & Rogues, Heralds & Reeves, Tourneys & Banners, Ramparts & Catapults, Keeps & Crossings, the four seasons, Old Abbeys, The Village Fair, Great Spires and Lowland Chapels. Each can be played with all its rules or with its tiles only.
+- **Every tile drawn** especially for this game.
+- **Your games are saved** in your browser after every move: continue later, replay a game step by step, and see your top scores.
+- **Help along the way:** a hint for your turn, the rules for every expansion, and what each tile and figure does.
