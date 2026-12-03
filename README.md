@@ -20,8 +20,7 @@ What changed in each release: [CHANGELOG.md](CHANGELOG.md).
 
 ## Problems and ideas
 
-Open an [issue](https://github.com/everlandsgame/everlandsgame.github.io/issues), or mail everlandsonlinegame@gmail.com. In the
-game, "Report a problem" copies your game so you can paste it into the issue.
+Open an [issue](https://github.com/everlandsgame/everlandsgame.github.io/issues), or mail everlandsonlinegame@gmail.com.
 
 ## About
 

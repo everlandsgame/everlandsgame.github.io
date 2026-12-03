@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026.12.03.3
+
+- A warmer look: the countryside in the colours of a summer afternoon, on a wooden table.
+
 ## 2026.12.03.2
 
 - Small fixes behind the scenes.
