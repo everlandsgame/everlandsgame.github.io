@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026.12.03.4
+
+- The board is evenly lit again, without the sun glow.
+
 ## 2026.12.03.3
 
 - A warmer look: the countryside in the colours of a summer afternoon, on a wooden table.
