@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026.12.03.5
+
+- Every tile freshly painted, like a little diorama: houses, towers with pennants, churches and trees standing in a painted landscape, with roads, rivers and cobbled towns.
+- No two tiles quite alike: rivers meander, roads bend and city walls curve a little differently on each tile, while every tile still joins its neighbours.
+- The seasons are easy to spot: blossom trees in First Blossom, haystacks in High Summer, autumn trees in Golden Autumn and snow in Deep Winter.
+- Statues stand tall in the middle of a roundabout.
+- Tiles show more clearly where one field ends and the next begins.
+
 ## 2026.12.03.4
 
 - The board is evenly lit again, without the sun glow.
