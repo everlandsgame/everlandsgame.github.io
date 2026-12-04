@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026.12.04.3
+
+- Lessons: learn the game, The Brook, The Hermit, Farmland, Taverns & Spires, Merchants & Masons and Sky Gliders one example at a time, from "Lessons" in the toolbar, "Learn to play" on the start screen, "Learn" on an expansion's card or "Try it" in the rules.
+- A new mini expansion, Sky Gliders: 8 tiles with a glider that flies your villager 1 to 3 tiles away, where it may join a road, city or monastery even if it is occupied. Watch the die roll and the flight; hover "Use the flying machine" to see where each roll would take it.
+- Goods you collect fly from the completed city to your banner.
+- The board keeps its view when you reload the page: panned and zoomed as you left it.
+- New console commands (bottom left of the board): score, bag, fits, rules and stats. Type help to see what each does.
+- Wi09 (Deep Winter) now has two cities, as on the tile: the wall from the corner separates them.
+
 ## 2026.12.04.2
 
 - Roads end at what each tile shows: a pond, a skating pond, a grove, a tent camp, a snowy wood, a maypole or a farm.
