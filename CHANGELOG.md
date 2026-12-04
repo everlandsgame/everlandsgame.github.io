@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026.12.04.2
+
+- Roads end at what each tile shows: a pond, a skating pond, a grove, a tent camp, a snowy wood, a maypole or a farm.
+- A new look for the sidebar: player banners with a score seal and the score if the game ended now, a compact supply, a wax-seal hint button and help behind a "?".
+- Fewer buttons on the tile you place: one figure per feature, with the abbot, messenger, mayor and scarecrow chosen in the sidebar where a villager may go too.
+- The log moved to a box at the bottom left of the board: its last lines folded, more with one click.
+- A new expansion, Flocks & Vineyards: 19 tiles with geese and vineyards, and a shepherd who grows his flock from a bag of sheep, until a wolf comes or he herds it for points.
+
 ## 2026.12.04
 
 - Every Old Abbey, Lowland Chapel and Great Spire has a building of its own.
