@@ -1,5 +1,17 @@
 # Changelog
 
+## 2026.12.04
+
+- Every Old Abbey, Lowland Chapel and Great Spire has a building of its own.
+- Villages are little hamlets on a cobbled square, and roads clearly end there.
+- The hermit's gardens are vegetable patches, with pumpkins in autumn.
+- New farmyards: a cow by its barn, donkeys in their paddock and pigs in their pen.
+- The highwaymen are two hooded robbers, one with a club and one with a sack of loot.
+- Winter tiles are snowy in the middle with green edges, so they join every other tile.
+- Fallen leaves, snowbanks or a hedge show where a road ends just before another road.
+- Many tiles show more clearly where fields, roads and rivers are split.
+- Fixed: on the double river source of Wyrm & Sprite, the field along the city is two fields, split where the river reaches the city wall.
+
 ## 2026.12.03.5
 
 - Every tile freshly painted, like a little diorama: houses, towers with pennants, churches and trees standing in a painted landscape, with roads, rivers and cobbled towns.
