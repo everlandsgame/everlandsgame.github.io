@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026.12.05
+
+- New mini expansion: The Sentinels, 12 tiles with a watchtower. When a road or city is completed with your villager on a tower's tile, the tower scores first, for what it watches over on its tile and the 8 around it: villagers, coats of arms, roads, monasteries or cities. Every villager there scores it, with no majority. The log shows how the points were counted, and there is a lesson.
+- New lessons: Wyrm & Sprite (the dragon, the fairy and the magic portal), Watchtowers & Rogues (towers, watchmen and thieves), Lowland Chapels (roads to a church, a villager on it), First Blossom (Spring tiles scoring, the statue) and The Sentinels.
+- Reloading the page opens again what you had open: the rules where you were reading, the tile overview with its filters, top scores, your games, a tile's details, a lesson at its example.
+
 ## 2026.12.04.3
 
 - Lessons: learn the game, The Brook, The Hermit, Farmland, Taverns & Spires, Merchants & Masons and Sky Gliders one example at a time, from "Lessons" in the toolbar, "Learn to play" on the start screen, "Learn" on an expansion's card or "Try it" in the rules.
