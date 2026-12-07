@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026.12.07
+
+- Every major expansion now has a lesson. New: Heralds & Reeves (the town hall, the messenger riding on, the mayor's favour, a crisis meeting, the scarecrow), Tourneys & Banners (nominating a figure, a road and a field tournament, the prize tile and its statue, a tie), Ramparts & Catapults (defenders at the posts, a counter attack, catapults and an attack, a question mark, the counter attacks at the end), Keeps & Crossings (bridges and what they pay, a castle and its maiden, taking her back, a barn) and Flocks & Vineyards (the shepherd, growing and herding his flock, the geese, a wolf, vineyards, two shepherds sharing one flock).
+- Starting a new game or opening one of your games during a lesson now ends the lesson, instead of leaving its panel on screen.
+
 ## 2026.12.05
 
 - New mini expansion: The Sentinels, 12 tiles with a watchtower. When a road or city is completed with your villager on a tower's tile, the tower scores first, for what it watches over on its tile and the 8 around it: villagers, coats of arms, roads, monasteries or cities. Every villager there scores it, with no majority. The log shows how the points were counted, and there is a lesson.
