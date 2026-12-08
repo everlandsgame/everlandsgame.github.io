@@ -1,5 +1,18 @@
 # Changelog
 
+## 2026.12.08.2
+
+- Flocks & Vineyards: you now see a token being drawn for a shepherd. The bag is shaken above him, the token turns
+  over, and its sheep join his flock, which now shows at his feet on the board (hover it for its tokens). A wolf chases
+  the sheep back into the bag. Afterwards the bag shows how many tokens and wolves are still in it.
+- Flocks & Vineyards: the question whether to grow or herd your flock is no longer stretched across the screen.
+- Painted tiles are kept in your browser: on your next visit they appear at once instead of being painted again (and
+  after a release that paints them differently, they are painted anew by themselves).
+- On the painted tiles, every road into a city now plainly runs up to a gatehouse in its wall.
+- Heralds & Reeves: two tiles now have the roads into a city that their pictures show, so a messenger can ride on into
+  that city: the First Blossom tile with the water tower (its road also leads to the city's gate), and the Ramparts &
+  Catapults tile whose road forks to two cities (it now leads to both).
+
 ## 2026.12.08
 
 - All tiles are painted now, in the style of a hand-painted board game: towns of big houses inside winding stone
