@@ -1,5 +1,21 @@
 # Changelog
 
+## 2026.12.08
+
+- All tiles are painted now, in the style of a hand-painted board game: towns of big houses inside winding stone
+  walls, monasteries, inns by their ponds, cathedrals, farms with their animals, rivers with bridges, and each season
+  in its own colours. Every expansion is painted, the big tiles too (the tournament grounds and the fortress) as one
+  picture over all their parts. Tiles are painted while you play; for a moment a tile may still show plain grass.
+- The villagers have a new look: a sturdy wooden pawn, easier to see on the board and in the sidebar.
+- Ramparts & Catapults: the river tile with the vegetable garden now has a city's siege symbol, as its picture shows
+  (it had a monastery's).
+- Reloading the page after leaving a finished game for the start screen now stays on the start screen, instead of showing that game's end again.
+- New major expansion: Tents & Tumblers. 20 tiles with a circus site or an acrobat site. The big top travels from
+  circus site to circus site, and each time it moves the show it leaves scores for every figure around it. Stack your
+  villagers as acrobats into a pyramid of three (score it, or 5 each at the end), and place your ringmistress near the
+  sites for extra points. With a lesson to learn it.
+- The new game dialog now remembers how many opponents you chose last time, like the expansions and the difficulty.
+
 ## 2026.12.07
 
 - Every major expansion now has a lesson. New: Heralds & Reeves (the town hall, the messenger riding on, the mayor's favour, a crisis meeting, the scarecrow), Tourneys & Banners (nominating a figure, a road and a field tournament, the prize tile and its statue, a tie), Ramparts & Catapults (defenders at the posts, a counter attack, catapults and an attack, a question mark, the counter attacks at the end), Keeps & Crossings (bridges and what they pay, a castle and its maiden, taking her back, a barn) and Flocks & Vineyards (the shepherd, growing and herding his flock, the geese, a wolf, vineyards, two shepherds sharing one flock).
