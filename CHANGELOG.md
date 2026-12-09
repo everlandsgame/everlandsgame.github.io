@@ -1,5 +1,20 @@
 # Changelog
 
+## 2026.12.09
+
+- New minor expansion: The Orchards. 6 tiles with a fruit tree and its market stall. Place a villager on a tree tile or
+  next to one (also diagonally) and you may harvest the tree, 2 to 5 points and a fruit to keep, or sell different
+  fruits together: 3, 6, 10 or 15 points for 1 to 4. Each fruit you keep is 1 point at the end. With a lesson.
+- New minor expansion: The Uprising. 12 tiles with a revolt symbol, 9 of them in a game. Drawing one sends the
+  unprotected villagers on cities, roads or monasteries home, player by player until someone loses one; protected
+  villagers score 2 instead. Protect the villager you place for 4 points, or one already out for 2. With a lesson.
+- New minor expansion: The Plague. Its tile brings the plague, and when an infected area grows, it spreads to an area
+  next to it: you choose where. Every villager that comes into an infected area is tested, shown as a card turning
+  over: most stay, some go home, and rarely one dies. Optionally the plague tile starts next to the start tile. With a
+  lesson.
+- Watchtowers & Rogues: when a thief symbol is drawn, the points your watchmen score now show on their towers after
+  you close its popup (they had already faded behind it).
+
 ## 2026.12.08.2
 
 - Flocks & Vineyards: you now see a token being drawn for a shepherd. The bag is shaken above him, the token turns
