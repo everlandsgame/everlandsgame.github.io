@@ -1,5 +1,26 @@
 # Changelog
 
+## 2026.12.09.2
+
+- When it is your turn again, a short card sums up what the other players did meanwhile: their points by kind, and any
+  of your villagers sent home or lost.
+- Hover a spot where your tile doesn't fit as it is turned: the edges that clash light up red, with what is there, what
+  your tile shows, and the turn that does fit.
+- The new game dialog has quick choices (Base game, Classic, All four seasons, Everything) and your own setups, saved
+  under a name.
+- A mini-map in the corner of the board shows all of it once part is out of view, your view outlined and every
+  villager a dot; click or drag on it to look there.
+- Sound, if you like: short sounds for a tile placed, points scored, revolts, the plague's tests and the end of a game.
+  Off at first; the 🔇 button in the toolbar turns it on.
+- Every expansion now has a lesson. New ones:
+  - High Summer, Golden Autumn and Deep Winter: what each season's tiles score around them, the statue, and roads
+    ending at a celebration or in the snow;
+  - Old Abbeys: a monk, and the claustral prior scoring its row and column;
+  - Great Spires: roads to a cathedral scoring double, and the archbishop;
+  - The Village Fair: taking one of your figures back with a festival tile, the tile still scoring as usual.
+- The painted Golden Autumn tiles show their forests, pumpkin patch, harvest celebration and grain fields where roads
+  end, and Deep Winter's show Santa's sleigh among firs and a snowy square with a Christmas tree, as on the originals.
+
 ## 2026.12.09
 
 - New minor expansion: The Orchards. 6 tiles with a fruit tree and its market stall. Place a villager on a tree tile or
