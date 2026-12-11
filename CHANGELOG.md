@@ -1,5 +1,23 @@
 # Changelog
 
+## 2026.12.11
+
+- A new expansion, The Pickpockets: 8 tiles with a bag symbol. Drawing one, everyone puts their pickpocket by another
+  player's score; when that player scores, the pickpocket takes half as many points for its owner, without taking any
+  from them. One still out at the end scores 3. With its rules, painted tiles and a lesson that starts with putting
+  yours.
+- Three choices are explained the moment you make them, with what they are worth right now: taking a figure back with
+  a festival tile (what it would still score), protecting a villager from revolts (the revolts still in the bag) and
+  taking your abbot back (its points now and once surrounded). "Don't explain this again" turns each off; the rules
+  turn them on again.
+- A builder's extra turn is hard to miss now: "Extra turn!" pops up over the tile, the builder bounces, a chime plays
+  (with sound on), and the player's row shows "+1 turn" until it is played. A computer player's extra turn is named
+  as such, after a short pause.
+- A dragon symbol's popup now comes before the dragon flies; closing it sets the dragon off, followed on the board.
+- Goods from a completed city fly to the player from the tiles that show them, not all from the tile that closed it.
+- The Merchants & Masons lesson has a new step: a city with two kinds of goods, completed by you while another player
+  scores it.
+
 ## 2026.12.09.2
 
 - When it is your turn again, a short card sums up what the other players did meanwhile: their points by kind, and any
