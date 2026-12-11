@@ -1,5 +1,16 @@
 # Changelog
 
+## 2026.12.11.3
+
+- Achievements, in a new tab next to Top scores and Statistics: your best in one game in three levels (bronze, silver,
+  gold), such as a high score or a great city, and what adds up over all your games (games won, cities completed,
+  points scored, …) in levels up to 100, each with your progress towards the next. They count from your first finished
+  game; cities, roads and best turns from games finished from now on.
+- What a game earned is celebrated as it ends: a card with its medal or icon, confetti and (with sound on) a short
+  fanfare; a click goes straight on to the end screen. Your games and the Top scores list show it per game too.
+- Statistics show your records: highest score, biggest city and longest road, and the most points from one feature
+  and in one turn.
+
 ## 2026.12.11.2
 
 - While you place a tile, everything you can do with it shows in a card at the top right of the board: another
