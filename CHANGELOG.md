@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026.12.11.2
+
+- While you place a tile, everything you can do with it shows in a card at the top right of the board: another
+  figure, a builder or pig to add, something to do instead (each group only when it applies), and placing it without
+  a villager.
+- Finding your villagers on a large board: hold F, or press "My figures", and they light up while the rest of the
+  board dims; 1–6 does the same for another player's. Zoomed far out, villagers no longer shrink out of sight, and
+  they get a white edge.
+
 ## 2026.12.11
 
 - A new expansion, The Pickpockets: 8 tiles with a bag symbol. Drawing one, everyone puts their pickpocket by another
