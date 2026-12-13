@@ -1,5 +1,21 @@
 # Changelog
 
+## 2026.12.13
+
+- Ramparts & Catapults, easier to follow on the fortress:
+  - the painted fortress shows its defense posts as the original does: each row of spaces on a wooden walk with the
+    post's shield, its meeple space, and a gold banner where its catapult comes. Spaces that don't count with this many
+    players are crossed out, and each row shows how full it is;
+  - a defender jumps from your tile to its post; a row it fills lights up for the counter attack, each player's points
+    rise over it, and the villagers there go home;
+  - a catapult rolls in to its banner when it comes, and fires a stone at the row when it attacks; after the attack's
+    popup, the villagers at the post and the figures it took off fly home. At the end, every post's points show on the
+    fortress too;
+  - the villagers and catapults on the fortress are bigger, and the painting has no catapults of its own any more;
+  - the lesson shows defenders stacked on a meeple space, and its steps with a siege symbol go on to place that tile.
+- Putting your mayor in a city someone already holds: the grey lock no longer covers the mayor's button there.
+- The popups asking for a defense post, a catapult's post or a tournament figure no longer stretch across the screen.
+
 ## 2026.12.11.3
 
 - Achievements, in a new tab next to Top scores and Statistics: your best in one game in three levels (bronze, silver,
