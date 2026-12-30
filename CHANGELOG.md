@@ -1,5 +1,20 @@
 # Changelog
 
+## 2026.12.30
+
+- The expansions are called tales now: in the new game, the base game is The Everlands, then the great tales and the
+  little tales; the rules, tile overview and top scores say tales too.
+- A new little tale, The Merchant League: roads and cities with barrels give you barrels of goods to load by three
+  cogs. A full cog sails across the board, and the most barrels of its goods score its sail. Watch out for rats! With a
+  lesson.
+- Every tale's tiles carry its icon in a corner, and the tile in your hand shows it too: hover it to see which tale it
+  is and what it brings. The 🏷️ button in the toolbar hides the icons on the tiles.
+- Old Abbeys, Great Spires and Lowland Chapels are easier to tell apart: wayside crosses mark an abbey's row and
+  column, cobbled roads lead up to a spire or chapel (a figure on it scores them), and a windmill stands by each chapel.
+- On an Old Abbey you now choose the claustral prior with your tile ("Lie down as claustral prior"), instead of in a
+  popup after placing your figure.
+- Going on to the next step of a lesson while the last one was still moving no longer leaves the lesson stuck.
+
 ## 2026.12.13
 
 - Ramparts & Catapults, easier to follow on the fortress:
