@@ -1,5 +1,15 @@
 # Changelog
 
+## 2026.12.30.2
+
+- A new little tale, The Conjurers: tiles with a magic symbol let you move the mage onto a road or city (1 more
+  point per tile) or the witch (half the points). With a lesson.
+- A new little tale, The Standing Stones: put your obelisk where four fields meet; once the 4 × 4 square of tiles
+  around it is complete, it scores 16. With a lesson.
+- The little tales in the new game are easier to find: first Sky Gliders, The Conjurers and The Pickpockets, then the
+  others in alphabetical order, then The Plague and The Standing Stones.
+- The About page shows which version you are playing, at its bottom.
+
 ## 2026.12.30
 
 - The expansions are called tales now: in the new game, the base game is The Everlands, then the great tales and the
