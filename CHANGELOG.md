@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026.12.31.2
+
+- New console commands: "report" copies your game (the board and every move) to paste into a bug report, and "import"
+  opens such a copied game again, as a new game of yours that counts for no top score or achievement.
+
 ## 2026.12.31
 
 - A new little tale, The Ferrymen: tiles with a lake, where a ferry joins two of its roads; extending a road with a
