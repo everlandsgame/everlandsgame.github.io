@@ -1,5 +1,20 @@
 # Changelog
 
+## 2026.12.31.3
+
+- A new little tale, The Guild Quarters: the round city of Guildhall starts the game. Complete a road that leads to it
+  and you may send your villager into one of its four guild quarters instead of scoring the road, for a bonus for the
+  rest of the game (roads, coats of arms, monasteries, farmhouses). 2 more villagers each. With a lesson.
+- A new little tale, The Skywalks: build a skywalk across your tile or one next to it, a city from edge to edge over
+  fields and roads; a tile may even go down with a city against a field if a skywalk continues it. With a lesson.
+- Ramparts & Catapults now goes with The Guild Quarters: Guildhall lies beside the fortress, joined by the start tile.
+  With Wyrm & Sprite and The Brook, its double source sits on the fortress's river, so two rivers grow.
+- The little tale with the plague is now called Contagion. Its tokens no longer hide your villager: they stand beside it. Click a token to
+  see the area it infects. A figure tested is shown in close-up, with what happens to it; with all 20 tokens out, the
+  one you take away is marked. The sidebar counts the tokens out and the test cards left.
+- The final scoring adds up in the sidebar as it goes by, instead of showing the end result first.
+- The box with your tile's choices is now called Actions.
+
 ## 2026.12.31.2
 
 - New console commands: "report" copies your game (the board and every move) to paste into a bug report, and "import"
