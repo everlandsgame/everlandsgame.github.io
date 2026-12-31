@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026.12.31.4
+
+- The Orchards: harvesting needs no popup any more: with your villager next to a tree, its fruit is harvested at once
+  (with two trees in reach, click the one you want). To sell instead, choose "Sell fruit…" in the Actions box before
+  placing your villager.
+- The Orchards: you can only sell fruit with your villager on or next to a tree, as the rules say (also a tree with no
+  fruit left); before, you could sell anywhere. The lesson on selling now has a tree.
+
 ## 2026.12.31.3
 
 - A new little tale, The Guild Quarters: the round city of Guildhall starts the game. Complete a road that leads to it
