@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026.12.31
+
+- A new little tale, The Ferrymen: tiles with a lake, where a ferry joins two of its roads; extending a road with a
+  ferry, you may move it. With a lesson.
+- Keeps & Crossings: you can take your maiden back with a button by your tile, which shows what she scores.
+- After a lesson, "Lie down as claustral prior" works again in your games (it stayed greyed out until you reloaded).
+
 ## 2026.12.30.2
 
 - A new little tale, The Conjurers: tiles with a magic symbol let you move the mage onto a road or city (1 more
